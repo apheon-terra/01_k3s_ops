@@ -43,7 +43,7 @@ spec:
     image:
       repository: ghcr.io/authelia/authelia
       # TODO Switch to Authelia release tag on next release
-      tag: master@sha256:38edd2da89764e98dc1d1d8fbcc107f7d4e1a7c8d8328d14fcef8f655c9498ee
+      tag: master@sha256:44fd4048b4e8ce6efa6152e1c269f8379b7fa4a2c8adc7350599fd183ecf1737
     args: [--config, /config/configuration.yml, --config.experimental.filters, expand-env]
     env:
       AUTHELIA_AUTHENTICATION_BACKEND_LDAP_ADDITIONAL_USERS_DN: ou=users
