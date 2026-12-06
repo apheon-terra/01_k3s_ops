@@ -42,7 +42,7 @@ spec:
     image:
       repository: ghcr.io/lldap/lldap
       # TODO: Switch to release tag on next release
-      tag: latest-alpine@sha256:bb6e509b4a44e8e9985acfd95d83a85e252ed81879254d9751b9926e3ac26c62
+      tag: latest-alpine@sha256:078a1704462c531aedd94fa6f2706b11e5541e9a2e889fff9d58a9cf2bc19073
     env:
       TZ: Etc/UTC
       LLDAP_HTTP_PORT: &http-port 80
