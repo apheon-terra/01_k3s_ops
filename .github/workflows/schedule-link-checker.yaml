@@ -32,7 +32,7 @@ jobs:
           labels: |
             link-checker
       - name: Update Issue
-        uses: peter-evans/create-issue-from-file@433e51abf769039ee20ba1293a088ca19d573b7f # v4
+        uses: peter-evans/create-issue-from-file@317443de07254248210a7c9e4ecd6633ed4822fa # v6
         with:
           title: Broken links detected in docs 🔗
           issue-number: ${{ steps.link-checker-issue.outputs.issue_number }}
