@@ -30,6 +30,9 @@ rules:
   - apiGroups: [k8s.nginx.org]
     resources: ['*']
     verbs: [watch, list]
+  - apiGroups: [discovery.k8s.io]
+    resources: [endpointslices]
+    verbs: [get, list, watch]
 ---
 apiVersion: rbac.authorization.k8s.io/v1
 kind: ClusterRoleBinding
@@ -54,3 +57,4 @@ subjects:
 #     The second rule grants permission to list and watch ingresses in the extensions and networking.k8s.io API groups.
 #     The third rule grants permission to list and watch all resources in the gateway.networking.k8s.io API group.
 #     The fourth rule grants permission to list and watch all resources in the k8s.nginx.org API group.
+#     The fifth rule grants permission to get, list and watch endpointslices in the discovery.k8s.io API group.
